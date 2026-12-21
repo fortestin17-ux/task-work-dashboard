@@ -1,0 +1,2 @@
+# Supabase CLI binding. Run `supabase link` to set your project.
+project_id = "task-system"

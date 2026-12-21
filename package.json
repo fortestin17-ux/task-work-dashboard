@@ -1,0 +1,29 @@
+{
+  "name": "task-work-dashboard",
+  "private": true,
+  "version": "3.4.29",
+  "type": "module",
+  "description": "Task, calendar, chat and reporting dashboard — Vite + TypeScript, Supabase for auth, data and realtime.",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "dev": "vite",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "build": "npm run typecheck && vite build",
+    "preview": "vite preview",
+    "supabase:functions": "npx supabase functions deploy admin-users"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.116.0",
+    "react": "^19.3.0",
+    "react-dom": "^19.3.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.1.1",
+    "typescript": "^7.0.2",
+    "vite": "^8.3.0"
+  }
+}

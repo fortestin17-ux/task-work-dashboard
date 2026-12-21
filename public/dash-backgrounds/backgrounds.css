@@ -1,0 +1,41 @@
+html[data-bg="coast"]{--bg-art:url("/dash-backgrounds/coast/coast-day.svg");--bg-size:cover;--bg-pos:center bottom;--bg-attach:scroll;}
+html[data-bg="coast"][data-bgphase="dawn"]{--bg-art:url("/dash-backgrounds/coast/coast-dawn.svg");}
+html[data-bg="coast"][data-bgphase="dusk"]{--bg-art:url("/dash-backgrounds/coast/coast-dusk.svg");}
+html[data-bg="coast"][data-bgphase="night"]{--bg-art:url("/dash-backgrounds/coast/coast-night.svg");}
+html[data-theme="dark"][data-bg="coast"][data-bgphase]{--bg-art:url("/dash-backgrounds/coast/coast-night.svg");}
+html[data-bg="paper"]{--bg-art:url("/dash-backgrounds/paper/paper-light.svg");--bg-size:cover;--bg-pos:center bottom;--bg-attach:scroll;}
+html[data-theme="dark"][data-bg="paper"]{--bg-art:url("/dash-backgrounds/paper/paper-dark.svg");}
+html[data-bg="reef"]{--bg-art:url("/dash-backgrounds/reef/reef-light.svg");--bg-size:cover;--bg-pos:center bottom;--bg-attach:scroll;}
+html[data-theme="dark"][data-bg="reef"]{--bg-art:url("/dash-backgrounds/reef/reef-dark.svg");}
+html[data-bg="karst"]{--bg-art:url("/dash-backgrounds/karst/karst-day.svg");--bg-size:cover;--bg-pos:center bottom;--bg-attach:scroll;}
+html[data-bg="karst"][data-bgphase="dawn"]{--bg-art:url("/dash-backgrounds/karst/karst-dawn.svg");}
+html[data-bg="karst"][data-bgphase="dusk"]{--bg-art:url("/dash-backgrounds/karst/karst-dusk.svg");}
+html[data-bg="karst"][data-bgphase="night"]{--bg-art:url("/dash-backgrounds/karst/karst-night.svg");}
+html[data-theme="dark"][data-bg="karst"][data-bgphase]{--bg-art:url("/dash-backgrounds/karst/karst-night.svg");}
+html[data-bg="koipond"]{--bg-art:url("/dash-backgrounds/koipond/koipond-light.svg");--bg-size:cover;--bg-pos:center bottom;--bg-attach:scroll;}
+html[data-theme="dark"][data-bg="koipond"]{--bg-art:url("/dash-backgrounds/koipond/koipond-dark.svg");}
+html[data-bg="hotel-armenia-ruins"]{--bg-art:url("/dash-backgrounds/photos/hotel-armenia-ruins.webp");--bg-size:cover;--bg-pos:center bottom;--bg-attach:scroll;}
+html[data-bg="illus-city-terrace"]{--bg-art:url("/dash-backgrounds/photos/illus-city-terrace.webp");--bg-size:cover;--bg-pos:center bottom;--bg-attach:scroll;}
+html[data-bg="photo-matterhorn-lake"]{--bg-art:url("/dash-backgrounds/photos/photo-matterhorn-lake.webp");--bg-size:cover;--bg-pos:center bottom;--bg-attach:scroll;}
+html[data-bg="photo-himalaya"]{--bg-art:url("/dash-backgrounds/photos/photo-himalaya.webp");--bg-size:cover;--bg-pos:center bottom;--bg-attach:scroll;}
+html[data-bg="photo-city-river"]{--bg-art:url("/dash-backgrounds/photos/photo-city-river.webp");--bg-size:cover;--bg-pos:center bottom;--bg-attach:scroll;}
+html[data-bg="photo-beach-whitsundays"]{--bg-art:url("/dash-backgrounds/photos/photo-beach-whitsundays.webp");--bg-size:cover;--bg-pos:center bottom;--bg-attach:scroll;}
+@media (prefers-reduced-motion:no-preference){
+html[data-bganim][data-bg="coast"]{--bg-art:url("/dash-backgrounds/animated/coast-day.svg");}
+html[data-bganim][data-bg="coast"][data-bgphase="dawn"]{--bg-art:url("/dash-backgrounds/animated/coast-dawn.svg");}
+html[data-bganim][data-bg="coast"][data-bgphase="dusk"]{--bg-art:url("/dash-backgrounds/animated/coast-dusk.svg");}
+html[data-bganim][data-bg="coast"][data-bgphase="night"]{--bg-art:url("/dash-backgrounds/animated/coast-night.svg");}
+html[data-theme="dark"][data-bganim][data-bg="coast"][data-bgphase]{--bg-art:url("/dash-backgrounds/animated/coast-night.svg");}
+html[data-bganim][data-bg="paper"]{--bg-art:url("/dash-backgrounds/animated/paper-light.svg");}
+html[data-theme="dark"][data-bganim][data-bg="paper"]{--bg-art:url("/dash-backgrounds/animated/paper-dark.svg");}
+html[data-bganim][data-bg="reef"]{--bg-art:url("/dash-backgrounds/animated/reef-light.svg");}
+html[data-theme="dark"][data-bganim][data-bg="reef"]{--bg-art:url("/dash-backgrounds/animated/reef-dark.svg");}
+html[data-bganim][data-bg="karst"]{--bg-art:url("/dash-backgrounds/animated/karst-day.svg");}
+html[data-bganim][data-bg="karst"][data-bgphase="dawn"]{--bg-art:url("/dash-backgrounds/animated/karst-dawn.svg");}
+html[data-bganim][data-bg="karst"][data-bgphase="dusk"]{--bg-art:url("/dash-backgrounds/animated/karst-dusk.svg");}
+html[data-bganim][data-bg="karst"][data-bgphase="night"]{--bg-art:url("/dash-backgrounds/animated/karst-night.svg");}
+html[data-theme="dark"][data-bganim][data-bg="karst"][data-bgphase]{--bg-art:url("/dash-backgrounds/animated/karst-night.svg");}
+html[data-bganim][data-bg="koipond"]{--bg-art:url("/dash-backgrounds/animated/koipond-light.svg");}
+html[data-theme="dark"][data-bganim][data-bg="koipond"]{--bg-art:url("/dash-backgrounds/animated/koipond-dark.svg");}
+}
+html[data-bg="custom"]{--bg-art:var(--custom-bg,none);--bg-size:cover;--bg-pos:center;--bg-attach:scroll;}
